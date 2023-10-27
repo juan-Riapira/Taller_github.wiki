@@ -1,1 +1,5 @@
-Welcome to the Taller_github wiki!
+# Taller gitHub
+## Integrantes
+- Bibian Corredor
+- Valentina Vega
+- Juan Fernandez 
